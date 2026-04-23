@@ -24,8 +24,12 @@ function Footer() {
             </div>
 
             <div className="footer-col">
-                <h4>SIGUENOS</h4>
-
+                <h4>SÍGUENOS</h4>
+                <div className="social-icons">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" title="Twitter/X">𝕏</a>
+                    <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" title="Pinterest">📌</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram">📷</a>
+                </div>
             </div>
 
             <div className="fotter center down">

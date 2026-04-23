@@ -18,14 +18,16 @@ function Home() {
 
             </div>
 
-            <Card titulo="DISEÑO ÚNICO" descripcion="Piezas exclusivas con estética urbana y minimalista"
-            />
+            <div className="cards-container">
+                <Card titulo="DISEÑO ÚNICO" descripcion="Piezas exclusivas con estética urbana y minimalista"
+                />
 
-            <Card titulo="CALIDAD PREMIUM" descripcion="Materiales de alta calidad para máxima durabilidad."
-            />
+                <Card titulo="CALIDAD PREMIUM" descripcion="Materiales de alta calidad para máxima durabilidad."
+                />
 
-            <Card titulo="ENVÍO RÁPIDO" descripcion="Entrega express en 24-48 horas."
-            />
+                <Card titulo="ENVÍO RÁPIDO" descripcion="Entrega express en 24-48 horas."
+                />
+            </div>
 
             <Footer />
 
